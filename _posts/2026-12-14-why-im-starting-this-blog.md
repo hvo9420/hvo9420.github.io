@@ -14,9 +14,9 @@ I've been working in IT for a while now, and I've learned a lot that I never wro
 - **Growth.** The non-technical side: habits, confidence, and where I want to go next.
 
 ## Where I am now
-IT Helpdesk [ 5 Months]
-Technical Support Representative [ 2 years]
+-IT Helpdesk [ 5 Months]
+-Technical Support Representative [ 2 years]
 
 
 ## Where I want to be in a year
-System Administration
+-System Administration
