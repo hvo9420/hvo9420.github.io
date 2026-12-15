@@ -5,8 +5,6 @@ categories: [journey]
 tags: [career, goals]
 ---
 
-*Sample post: replace it with your own words.*
-
 I've been working in IT for a while now, and I've learned a lot that I never wrote down. This blog is where I'll keep track of it.
 
 ## What I'll write about
@@ -16,7 +14,9 @@ I've been working in IT for a while now, and I've learned a lot that I never wro
 - **Growth.** The non-technical side: habits, confidence, and where I want to go next.
 
 ## Where I am now
-Write a few lines about your current role and what you do day to day.
+IT Helpdesk [ 5 Months]
+Technical Support Representative [ 2 years]
+
 
 ## Where I want to be in a year
-Write your goals here, so you can look back on them in twelve months.
+System Administration
