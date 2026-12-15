@@ -13,7 +13,7 @@ I've been working in IT for a while now, and I've learned a lot that I never wro
 - **Lessons from work.** Problems I ran into and what they taught me.
 - **Growth.** The non-technical side: habits, confidence, and where I want to go next.
 
-## Where I am now
+## Work Experience
 -IT Helpdesk [ 5 Months]
 -Technical Support Representative [ 2 years]
 
