@@ -1,0 +1,11 @@
+---
+layout: page
+---
+<p class="lead">{{ page.summary }}</p>
+<p>
+  {% if page.tech %}<strong>Built with:</strong> {{ page.tech | join: ", " }}<br>{% endif %}
+  {% if page.repo %}<a href="{{ page.repo }}"><i class="fab fa-github"></i> View the code</a>{% endif %}
+  {% if page.demo %} · <a href="{{ page.demo }}">Live demo</a>{% endif %}
+</p>
+{{ content }}
+<p><a href="{{ '/projects/' | relative_url }}">← All projects</a></p>
