@@ -34,8 +34,8 @@ twitter:
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: Your Name
-  email: you@example.com # change to your email address
+  name: Henry Vo
+  email:  https://volunteer-request.on.spiceworks.com/portal # change to your email address
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
     # The first element serves as the copyright owner's link
@@ -247,4 +247,4 @@ jekyll-archives:
 
 # GUESS: replace with the link to your ticketing page. The "Get support" tab and
 # button point here.
-support_url: "https://example.com/your-ticketing-page"
+support_url: "https://volunteer-request.on.spiceworks.com/portal"
