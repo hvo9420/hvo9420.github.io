@@ -39,4 +39,4 @@
 # "Get support" icon in the sidebar; the link is support_url in _config.yml.
 - type: support
   icon: "fas fa-life-ring"
-  url: "https://example.com/your-ticketing-page" # keep in sync with support_url
+  url: "https://volunteer-request.on.spiceworks.com/portal" # keep in sync with support_url
