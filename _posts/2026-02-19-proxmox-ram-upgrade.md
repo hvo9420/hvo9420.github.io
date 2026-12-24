@@ -18,5 +18,3 @@ After the initial setup and deploying two Windows Server virtual machines, the p
 
 ## The fix
 After some consideration, I believe it was not an issue with the installation of the RAM or network connection. I did a thorough inspection of the hardware and sure enough the SATA cable had been disconnected. After I reseated the cable, the server functioned normally with the new RAM installed.
-
-*Originally posted on [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7430506932379234304/).*

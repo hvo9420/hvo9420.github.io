@@ -6,5 +6,3 @@ tags: [comptia, security-plus]
 ---
 
 I'm happy to share that I've obtained a new certification: CompTIA Security+ ce Certification from CompTIA!
-
-*Originally posted on [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7454948171891359744/).*

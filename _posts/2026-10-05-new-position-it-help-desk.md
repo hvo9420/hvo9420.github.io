@@ -6,5 +6,3 @@ tags: [career]
 ---
 
 I'm happy to share that I'm starting a new position as IT Help Desk at Marina Landscape!
-
-*Originally posted on [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7512770194839269376/).*

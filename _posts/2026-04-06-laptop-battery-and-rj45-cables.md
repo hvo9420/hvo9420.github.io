@@ -14,5 +14,3 @@ I started by diagnosing and resolving a laptop issue where the device wasn't hol
 
 ## Terminating RJ45 cables
 I also spent time terminating RJ45 cables to verify network connectivity and ensure proper functionality. Both the laptop connection and cable tests were successful.
-
-*Originally posted on [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7446819235902701568/).*
